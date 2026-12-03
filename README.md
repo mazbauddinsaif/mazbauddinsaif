@@ -34,6 +34,21 @@
  
  ---
  
+ ## 🤖 AI Usage
+ 
+ <p align="center">
+   <picture>
+     <source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mazbauddinsaif/mazbauddinsaif/usage-card/ai-usage-phone-dark.svg">
+     <source media="(max-width: 1099px)" srcset="https://raw.githubusercontent.com/mazbauddinsaif/mazbauddinsaif/usage-card/ai-usage-phone-light.svg">
+     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mazbauddinsaif/mazbauddinsaif/usage-card/ai-usage-dark.svg">
+     <img src="https://raw.githubusercontent.com/mazbauddinsaif/mazbauddinsaif/usage-card/ai-usage-light.svg" alt="AI usage: tokens, API-equivalent cost, tools and top models"/>
+   </picture>
+ </p>
+ 
+ <p align="center"><sub>Updated daily from my local usage data; the card shows its own date. Costs are API-equivalent list prices, not what I paid. <a href="https://github.com/mazbauddinsaif/ai-usage-card">How it works →</a></sub></p>
+ 
+ ---
+ 
  ## 🧑‍💻 About Me
  
  ```yaml
