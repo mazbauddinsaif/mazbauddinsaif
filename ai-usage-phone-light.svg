@@ -1,50 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 698" width="400" height="698" role="img" aria-label="AI usage over the last 6 months: 9.7B tokens, $5,319 API-equivalent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 698" width="400" height="698" role="img" aria-label="AI usage over the last 6 months: 9.2B tokens, $5,139 API-equivalent">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F8FA"/></linearGradient></defs>
 <rect width="400" height="698" rx="16" fill="url(#bg)"/>
 <rect x="0.75" y="0.75" width="398.5" height="696.5" rx="15.5" fill="none" stroke="#D0D7DE" stroke-width="1.5"/>
 <text x="20" y="38" font-family="'Courier New', ui-monospace, monospace" font-size="15" font-weight="700" fill="#59636E" text-anchor="start" letter-spacing="2">AI USAGE · LAST 6 MONTHS</text>
-<text x="20" y="60" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">updated 11 Dec 2026</text>
-<text x="20" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1F2328" text-anchor="start">9.7B</text>
+<text x="20" y="60" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">updated 14 Dec 2026</text>
+<text x="20" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1F2328" text-anchor="start">9.2B</text>
 <text x="20" y="134" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">tokens</text>
-<text x="200" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#B45309" text-anchor="start">$5,319</text>
+<text x="200" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#B45309" text-anchor="start">$5,139</text>
 <text x="200" y="134" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">API-equivalent</text>
 <line x1="20" y1="150" x2="380" y2="150" stroke="#D0D7DE" stroke-width="1"/>
 <text x="20" y="178" font-family="'Courier New', ui-monospace, monospace" font-size="15" font-weight="700" fill="#59636E" text-anchor="start" letter-spacing="2">TOKENS PER WEEK</text>
-<text x="380" y="178" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="end">peak 2.1B</text>
-<rect x="21.66" y="258.0" width="10.52" height="2.0" rx="2" fill="#D97706"><title>15 Jun to 21 Jun: 5.8M, $5.69</title></rect>
-<rect x="35.51" y="250.59" width="10.52" height="9.41" rx="2" fill="#D97706"><title>22 Jun to 28 Jun: 305M, $217</title></rect>
-<rect x="49.35" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="63.2" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="77.05" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="90.89" y="250.61" width="10.52" height="9.39" rx="2" fill="#D97706"><title>20 Jul to 26 Jul: 304M, $178</title></rect>
-<rect x="104.74" y="220.56" width="10.52" height="39.44" rx="2" fill="#D97706"><title>27 Jul to 2 Aug: 1.3B, $872</title></rect>
-<rect x="118.58" y="235.15" width="10.52" height="24.85" rx="2" fill="#D97706"><title>3 Aug to 9 Aug: 805M, $543</title></rect>
-<rect x="132.43" y="206.05" width="10.52" height="53.95" rx="2" fill="#D97706"><title>10 Aug to 16 Aug: 1.7B, $1,157</title></rect>
-<rect x="146.28" y="242.32" width="10.52" height="17.68" rx="2" fill="#D97706"><title>17 Aug to 23 Aug: 573M, $350</title></rect>
-<rect x="160.12" y="245.12" width="10.52" height="14.88" rx="2" fill="#D97706"><title>24 Aug to 30 Aug: 482M, $193</title></rect>
-<rect x="173.97" y="257.95" width="10.52" height="2.05" rx="2" fill="#D97706"><title>31 Aug to 6 Sep: 66.3M, $45.12</title></rect>
-<rect x="187.82" y="258.0" width="10.52" height="2.0" rx="2" fill="#D97706"><title>7 Sep to 13 Sep: 34.9M, $29.35</title></rect>
-<rect x="201.66" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="215.51" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="229.35" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="243.2" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="257.05" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="270.89" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="284.74" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="298.58" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="312.43" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="326.28" y="258.5" width="10.52" height="1.5" fill="#59636E"/>
-<rect x="340.12" y="255.45" width="10.52" height="4.55" rx="2" fill="#D97706"><title>23 Nov to 29 Nov: 147M, $43.44</title></rect>
-<rect x="353.97" y="194.0" width="10.52" height="66.0" rx="2" fill="#D97706"><title>30 Nov to 6 Dec: 2.1B, $861</title></rect>
-<rect x="367.82" y="202.81" width="10.52" height="57.19" rx="2" fill="#D97706" fill-opacity="0.4"><title>7 Dec to 13 Dec (so far): 1.9B, $825</title></rect>
+<text x="380" y="178" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="end">peak 1.9B</text>
+<rect x="21.6" y="258.0" width="10.13" height="2.0" rx="2" fill="#D97706"><title>16 Jun to 21 Jun: 5.8M, $5.69</title></rect>
+<rect x="34.93" y="249.45" width="10.13" height="10.55" rx="2" fill="#D97706"><title>22 Jun to 28 Jun: 305M, $217</title></rect>
+<rect x="48.27" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="61.6" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="74.93" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="88.27" y="249.48" width="10.13" height="10.52" rx="2" fill="#D97706"><title>20 Jul to 26 Jul: 304M, $178</title></rect>
+<rect x="101.6" y="215.81" width="10.13" height="44.19" rx="2" fill="#D97706"><title>27 Jul to 2 Aug: 1.3B, $872</title></rect>
+<rect x="114.93" y="232.15" width="10.13" height="27.85" rx="2" fill="#D97706"><title>3 Aug to 9 Aug: 805M, $543</title></rect>
+<rect x="128.27" y="199.55" width="10.13" height="60.45" rx="2" fill="#D97706"><title>10 Aug to 16 Aug: 1.7B, $1,157</title></rect>
+<rect x="141.6" y="240.19" width="10.13" height="19.81" rx="2" fill="#D97706"><title>17 Aug to 23 Aug: 573M, $350</title></rect>
+<rect x="154.93" y="243.33" width="10.13" height="16.67" rx="2" fill="#D97706"><title>24 Aug to 30 Aug: 482M, $193</title></rect>
+<rect x="168.27" y="257.71" width="10.13" height="2.29" rx="2" fill="#D97706"><title>31 Aug to 6 Sep: 66.3M, $45.12</title></rect>
+<rect x="181.6" y="258.0" width="10.13" height="2.0" rx="2" fill="#D97706"><title>7 Sep to 13 Sep: 34.9M, $29.35</title></rect>
+<rect x="194.93" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="208.27" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="221.6" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="234.93" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="248.27" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="261.6" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="274.93" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="288.27" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="301.6" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="314.93" y="258.5" width="10.13" height="1.5" fill="#59636E"/>
+<rect x="328.27" y="254.91" width="10.13" height="5.09" rx="2" fill="#D97706"><title>23 Nov to 29 Nov: 147M, $43.44</title></rect>
+<rect x="341.6" y="207.38" width="10.13" height="52.62" rx="2" fill="#D97706"><title>30 Nov to 6 Dec: 1.5B, $629</title></rect>
+<rect x="354.93" y="194.0" width="10.13" height="66.0" rx="2" fill="#D97706"><title>7 Dec to 13 Dec: 1.9B, $840</title></rect>
+<rect x="368.27" y="257.51" width="10.13" height="2.49" rx="2" fill="#D97706" fill-opacity="0.4"><title>14 Dec (so far): 71.9M, $36.78</title></rect>
 <line x1="20" y1="260.5" x2="380" y2="260.5" stroke="#D0D7DE" stroke-width="1"/>
-<text x="20" y="284" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">15 Jun</text>
-<text x="380" y="284" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="end">13 Dec</text>
+<text x="20" y="284" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">16 Jun</text>
+<text x="380" y="284" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="end">14 Dec</text>
 <text x="20" y="318" font-family="'Courier New', ui-monospace, monospace" font-size="15" font-weight="700" fill="#59636E" text-anchor="start" letter-spacing="2">BY TOOL</text>
 <circle cx="26" cy="341" r="5" fill="#CF4F37"/>
 <text x="40" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">Claude Code</text>
-<text x="250" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">9.7B</text>
-<text x="380" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$5,291</text>
+<text x="250" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">9.2B</text>
+<text x="380" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$5,111</text>
 <circle cx="26" cy="367" r="5" fill="#1F8A5B"/>
 <text x="40" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">Cursor</text>
 <text x="250" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">33.4M</text>
@@ -58,35 +59,35 @@
 <text x="290" y="478" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">4.5B</text>
 <text x="380" y="478" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$2,985</text>
 <rect x="20" y="484" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
-<rect x="20" y="484" width="165.54" height="3" rx="1.5" fill="#7C5CD6"/>
+<rect x="20" y="484" width="174.3" height="3" rx="1.5" fill="#7C5CD6"/>
 <text x="20" y="510" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">claude-opus-5-5</text>
-<text x="290" y="510" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">3.0B</text>
-<text x="380" y="510" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$1,436</text>
+<text x="290" y="510" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">2.7B</text>
+<text x="380" y="510" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$1,311</text>
 <rect x="20" y="516" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
-<rect x="20" y="516" width="110.04" height="3" rx="1.5" fill="#7C5CD6"/>
+<rect x="20" y="516" width="106.06" height="3" rx="1.5" fill="#7C5CD6"/>
 <text x="20" y="542" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">claude-sonnet-5-5</text>
-<text x="290" y="542" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">1.1B</text>
-<text x="380" y="542" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$286</text>
+<text x="290" y="542" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">894M</text>
+<text x="380" y="542" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$231</text>
 <rect x="20" y="548" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
-<rect x="20" y="548" width="41.65" height="3" rx="1.5" fill="#7C5CD6"/>
+<rect x="20" y="548" width="34.81" height="3" rx="1.5" fill="#7C5CD6"/>
 <text x="20" y="574" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">claude-opus-4-8</text>
 <text x="290" y="574" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">612M</text>
 <text x="380" y="574" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$408</text>
 <rect x="20" y="580" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
-<rect x="20" y="580" width="22.62" height="3" rx="1.5" fill="#7C5CD6"/>
+<rect x="20" y="580" width="23.81" height="3" rx="1.5" fill="#7C5CD6"/>
 <text x="20" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">claude-sonnet-5</text>
 <text x="290" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">438M</text>
 <text x="380" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$117</text>
 <rect x="20" y="612" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
-<rect x="20" y="612" width="16.2" height="3" rx="1.5" fill="#7C5CD6"/>
+<rect x="20" y="612" width="17.06" height="3" rx="1.5" fill="#7C5CD6"/>
 <text x="20" y="638" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2328" text-anchor="start">claude-fable-5</text>
 <text x="290" y="638" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">37.2M</text>
 <text x="380" y="638" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$55.56</text>
 <rect x="20" y="644" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
 <rect x="20" y="644" width="2.0" height="3" rx="1.5" fill="#7C5CD6"/>
 <text x="20" y="670" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#59636E" text-anchor="start">other</text>
-<text x="290" y="670" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">69.7M</text>
-<text x="380" y="670" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$31.74</text>
+<text x="290" y="670" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2328" text-anchor="end">64.5M</text>
+<text x="380" y="670" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#B45309" text-anchor="end">$31.59</text>
 <rect x="20" y="676" width="360" height="3" rx="1.5" fill="#E3E8ED"/>
-<rect x="20" y="676" width="2.58" height="3" rx="1.5" fill="#7C5CD6"/>
+<rect x="20" y="676" width="2.51" height="3" rx="1.5" fill="#7C5CD6"/>
 </svg>
